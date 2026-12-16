@@ -176,6 +176,12 @@ article h4 {
     font-weight: bold;
 }
 
+nav a:focus-visible {
+    outline: 3px solid #7c3aed;
+    outline-offset: 3px;
+}
+
+
 /* Style pour le loader */
 #loader {
     position: fixed;
