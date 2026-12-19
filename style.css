@@ -120,6 +120,7 @@ article h4 {
 /* Style pour les logos des technologies */
 .logos-tech {
     display: flex;
+    flex-wrap: wrap; /*les loogospassent à la ligne sur petit écran*/
     gap: 10px;
     margin-top: 10px;
 }
@@ -179,6 +180,12 @@ article h4 {
 nav a:focus-visible {
     outline: 3px solid #7c3aed;
     outline-offset: 3px;
+}
+
+/* Style pour le footer */
+footer {
+    text-align: center;
+    padding: 20px;
 }
 
 
